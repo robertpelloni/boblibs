@@ -15,7 +15,7 @@ One thin in-house C-ABI contract per capability slot. Authorized by Robert on De
 
 | Contract | Revision | State | Provider (first) |
 |---|---|---|---|
-| `boblibs_math.h` — math (vectors, matrices, quaternions) | 1 | draft | GLM, via adapter (not yet built) |
+| `boblibs_math.h` — math (vectors, matrices, quaternions) | 1 | rev 1 — GLM adapter compiled, contract test ALL PASS (Dec 30, 2026) | GLM, via adapter (`adapters/glm/`) |
 
 ## Queued (in manifest-exercise order)
 
