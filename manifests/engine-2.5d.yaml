@@ -1,0 +1,19 @@
+# boblibs S3 example manifest — engine-2.5d
+# Provenance: extracted from BOBLIBS-EXAMPLE-MANIFESTS.md (BDK hub lane, Dec 29, 2026),
+# where the hand-validation against spec rules R1-R6 lives. Filed here Dec 30, 2026 when
+# the boblibs repository became the S3 home. 'bobgamelib' updated to 'bobsgamelibs'
+# per the Dec 30, 2026 name ruling; validation state is as recorded in the source file.
+boblibs: 1
+name: example-engine-25d
+extends: example-engine-2d       # INVENTED SYNTAX — the spec defines none (H4)
+profile: engine-2.5d
+axes:
+  footprint: standard
+  # style / complexity / target inherited
+slots:
+  render.2d: null                # presentation no longer renders through the 2D slot
+  render.gpu: { provider: bgfx, repo: bobgpu, path: libs/bgfx, pin: 991098b5e9bd56d09c09c8d97ed144b098557d86 }
+  # sim slots (physics.2d, script, ecs, storage, audio, ...) inherited unchanged
+presentation:
+  depth: parallax-3d             # §4.2: 3D-rendered scenes over the 2D playfield
+  lighting: dynamic              # §4.2
