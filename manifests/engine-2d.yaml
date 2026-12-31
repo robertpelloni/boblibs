@@ -1,7 +1,7 @@
 # boblibs S3 example manifest — engine-2d
 # Provenance: extracted from BOBLIBS-EXAMPLE-MANIFESTS.md (BDK hub lane, Dec 29, 2026),
 # where the hand-validation against spec rules R1-R6 lives. Filed here Dec 30, 2026 when
-# the boblibs repository became the S3 home. 'bobgamelib' updated to 'bobsgamelibs'
+# the boblibs repository became the S3 home. 'bobgamelib' updated to 'bobgamelibs'
 # per the Dec 30, 2026 name ruling; validation state is as recorded in the source file.
 boblibs: 1
 name: example-engine-2d
@@ -12,9 +12,9 @@ axes:
   footprint: standard            # §4.1's default class for engine-2d
   target: [windows, linux]
 slots:
-  platform:    { provider: sdl,        repo: bobsgamelibs, path: libs/sdl,        pin: bc7c64216940c5ee76ac3664de43e0b229cefded }
+  platform:    { provider: sdl,        repo: bobgamelibs, path: libs/sdl,        pin: bc7c64216940c5ee76ac3664de43e0b229cefded }
   render.2d:   { provider: bgfx,       repo: bobgpu,     path: libs/bgfx,       pin: 991098b5e9bd56d09c09c8d97ed144b098557d86 }
-  physics.2d:  { provider: box2d,      repo: bobsgamelibs, path: libs/box2d,      pin: 1b7aa84014e40caeb90cd80523d08f1473a2ebbc }
+  physics.2d:  { provider: box2d,      repo: bobgamelibs, path: libs/box2d,      pin: 1b7aa84014e40caeb90cd80523d08f1473a2ebbc }
   math:        { provider: glm,        repo: bobmath,    path: libs/glm,        pin: 6f14f4792a0cde5d0cf2c910506724d61cb95834 }
   audio:       { provider: miniaudio,  repo: bobsound,   path: libs/miniaudio,  pin: 877ea4a7c2601c7b0f2a44e83dfac42e6470fea6 }
   audio.codec: { provider: libsndfile, repo: bobsound,   path: libs/libsndfile, pin: 9d22c2a71d06a2d23c6c2e1bf55a4b806368f25a }
