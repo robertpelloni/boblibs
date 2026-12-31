@@ -16,6 +16,7 @@ One thin in-house C-ABI contract per capability slot. Authorized by Robert on De
 | Contract | Revision | State | Provider (first) |
 |---|---|---|---|
 | `boblibs_math.h` — math (vectors, matrices, quaternions) | 1 | rev 1 — GLM adapter compiled, contract test ALL PASS (Dec 30, 2026) | GLM, via adapter (`adapters/glm/`) |
+| `boblibs_ecs.h` — ecs (world, entities, POD components, iteration) | 1 | DRAFT — flecs ruled canonical Dec 30, 2026; adapter drafted, build awaiting Robert's go-ahead (flecs clone flagged by the environment's execution-risk check) | flecs, via adapter (`adapters/flecs/`, uncompiled) |
 
 ## Queued (in manifest-exercise order)
 
