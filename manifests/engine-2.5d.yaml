@@ -1,7 +1,7 @@
 # boblibs S3 example manifest — engine-2.5d
 # Provenance: extracted from BOBLIBS-EXAMPLE-MANIFESTS.md (BDK hub lane, Dec 29, 2026),
 # where the hand-validation against spec rules R1-R6 lives. Filed here Dec 30, 2026 when
-# the boblibs repository became the S3 home. 'bobgamelib' updated to 'bobsgamelibs'
+# the boblibs repository became the S3 home. 'bobgamelib' updated to 'bobgamelibs'
 # per the Dec 30, 2026 name ruling; validation state is as recorded in the source file.
 boblibs: 1
 name: example-engine-25d
