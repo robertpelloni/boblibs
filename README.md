@@ -7,7 +7,7 @@
 Robert's ruling (Dec 30, 2026) settled the family's library names, open since Dec 19, 2026:
 
 - **boblibs** — the general library (this repository: the contract layer and the combination manifests for the whole family).
-- **bobsgamelibs** — the game library (the former `bobgamelib` repository, renamed the same day; the old name redirects).
+- **bobgamelibs** — the game library (the former `bobgamelib` repository, renamed the same day; the old name redirects).
 - Both live **inside BDK**, alongside the layers that consume them (bobtk, blang, bobwm, bobos). BDK is the umbrella; nothing was renamed away.
 
 ## The three strata (architecture spec, Dec 22, 2026)
@@ -22,8 +22,8 @@ First S2 increment landed the day of authorization: the contract pattern (`contr
 
 Two slot decisions on record:
 
-- **anim — built in-house** (Robert, Dec 30, 2026), taking inspiration from upstream. ozz-animation stays pinned in bobsgamelibs as the reference/inspiration for that work; the anim contract will be written against the in-house implementation's shape, not ozz's API. This supersedes the Dec 29, 2026 pin-as-provider ruling for the anim slot. (nav and the LOD provider were not addressed by the Dec 30 ruling; their Dec 29 pins stand.)
-- **ecs — OPEN.** flecs is pinned in bobsgamelibs (promoted from ssmp, Dec 29, 2026) and is the only ECS in the family tree, but whether flecs becomes *the* canonical ecs provider — the one the ecs contract is written against — is Robert's question, asked Dec 30, 2026 and not yet ruled. The ecs contract is therefore not written yet.
+- **anim — built in-house** (Robert, Dec 30, 2026), taking inspiration from upstream. ozz-animation stays pinned in bobgamelibs as the reference/inspiration for that work; the anim contract will be written against the in-house implementation's shape, not ozz's API. This supersedes the Dec 29, 2026 pin-as-provider ruling for the anim slot. (nav and the LOD provider were not addressed by the Dec 30 ruling; their Dec 29 pins stand.)
+- **ecs — OPEN.** flecs is pinned in bobgamelibs (promoted from ssmp, Dec 29, 2026) and is the only ECS in the family tree, but whether flecs becomes *the* canonical ecs provider — the one the ecs contract is written against — is Robert's question, asked Dec 30, 2026 and not yet ruled. The ecs contract is therefore not written yet.
 
 Program record: the BDK split registry and `BOBLIBS-ARCHITECTURE-SPEC.md`, held by the BDK hub lane.
 
