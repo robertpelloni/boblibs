@@ -1,7 +1,7 @@
 # boblibs S3 example manifest — engine-photo
 # Provenance: extracted from BOBLIBS-EXAMPLE-MANIFESTS.md (BDK hub lane, Dec 29, 2026),
 # where the hand-validation against spec rules R1-R6 lives. Filed here Dec 30, 2026 when
-# the boblibs repository became the S3 home. 'bobgamelib' updated to 'bobsgamelibs'
+# the boblibs repository became the S3 home. 'bobgamelib' updated to 'bobgamelibs'
 # per the Dec 30, 2026 name ruling; validation state is as recorded in the source file.
 boblibs: 1
 name: example-engine-photo
@@ -12,7 +12,7 @@ axes:
   footprint: cinematic           # required by §4.4
   target: [windows, linux]
 slots:
-  platform:    { provider: sdl,           repo: bobsgamelibs, path: libs/sdl,            pin: bc7c64216940c5ee76ac3664de43e0b229cefded }
+  platform:    { provider: sdl,           repo: bobgamelibs, path: libs/sdl,            pin: bc7c64216940c5ee76ac3664de43e0b229cefded }
   render.gpu:  { provider: bgfx,          repo: bobgpu,     path: libs/bgfx,           pin: 991098b5e9bd56d09c09c8d97ed144b098557d86 }
   shader.toolchain:
                [ { provider: vulkan-headers, repo: bobgpu, path: libs/vulkan-headers, pin: b32b336a4e540ca06c830c48deee337b6f5bca20 },
@@ -21,7 +21,7 @@ slots:
   image:       { provider: openexr,       repo: bobimage,   path: libs/openexr,        pin: 830a1ed207b76e76ddd9355790bf44d1f1ef2534 }
   image.raster: { provider: openimageio,  repo: bobgfx,     path: libs/openimageio,    pin: 3c394c7000368a5ca7bf89bb4219fff11d5f500d }
   asset.import: { provider: cgltf,        repo: ssmp,       path: refs/3d/cgltf,       pin: 85cd62382dfea638278962690cf515023f33ed00 }
-  physics.3d:  { provider: bullet3,       repo: bobsgamelibs, path: libs/bullet3,        pin: d3afe76132fc76b0f9b2359cbaef47a3766e7fbb }
+  physics.3d:  { provider: bullet3,       repo: bobgamelibs, path: libs/bullet3,        pin: d3afe76132fc76b0f9b2359cbaef47a3766e7fbb }
   audio:       { provider: miniaudio,     repo: bobsound,   path: libs/miniaudio,      pin: 877ea4a7c2601c7b0f2a44e83dfac42e6470fea6 }
   ai.infer:    { provider: onnxruntime,   repo: bobai,      path: libs/onnxruntime,    pin: f0fa76651e9c6fa607bdef2dab12985e65507512, optional: true }
   script:      { provider: lua,           repo: ssmp,       path: refs/core/lua,       pin: febad3d2559631411aaa9916597617ed5a76a185 }
